@@ -56,3 +56,8 @@
   // // var a = 25;   //output 75
   // let a = 25;    //SyntaxError: Identifier 'a' has already been declared   
   // console.log(a + b);
+
+
+//   +true;
+// !'Lydia';
+// output :1 and false
